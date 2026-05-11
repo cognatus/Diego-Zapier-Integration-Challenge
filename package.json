@@ -1,0 +1,17 @@
+{
+  "name": "diego-zapier-challenge",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "jest --testTimeout 10000"
+  },
+  "dependencies": {
+    "zapier-platform-core": "18.6.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.0",
+    "nock": "^13.5.6"
+  },
+  "private": true,
+  "main": "index.js"
+}
